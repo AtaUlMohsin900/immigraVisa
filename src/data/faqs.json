@@ -1,0 +1,43 @@
+[
+    {
+        "id": 1,
+        "title": "What services does the consultant offer for student visas?",
+        "desc": "Our Consultant provides complete assistance for student visas, including application guidance, document preparation, mock interview sessions, and continuous support throughout the entire process"
+    },
+    
+    {
+        "id": 2,
+        "title": "How does our consultant help with university and course selection?",
+        "desc": " We offer tailored counseling sessions to understand your preferences and career aspirations, recommend universities that match your profile, and provide support throughout the application process to ensure you make the right choice for your university and course."
+    },
+    {
+        "id": 3,
+        "title": "What type of admission support does Universel Consultant provide?",
+        "desc": "We offer application reviews, advice on crafting compelling Statements of Purpose (SOPs), assistance with recommendation letters, and interview coaching to enhance your university application."
+    },
+    {
+        "id": 4,
+        "title": "How does Universel Consultant support students before departure?",
+        "desc": "We provide pre-departure orientations, help with travel arrangements such as flight bookings and airport pickups, and offer comprehensive packing lists to ensure you're fully prepared for living and studying abroad."
+    },
+    {
+        "id": 5,
+        "title": "What is your warranty policy?",
+        "desc": "We offer a [specify duration] warranty on our products. Please see our warranty policy for specific details and coverage."
+    },
+    {
+        "id": 6,
+        "title": "What are your shipping and delivery policies?",
+        "desc": "Our shipping and delivery policies vary depending on the location and shipping method chosen. Please refer to our shipping page for detailed information."
+    },
+    {
+        "id": 7,
+        "title": "What payment methods do you accept?",
+        "desc": "We accept various payment methods, including [list accepted payment methods]. You can choose the most convenient option during the checkout process."
+    },
+    {
+        "id": 8,
+        "title": "Do you have a customer loyalty program?",
+        "desc": "Yes, we have a customer loyalty program. Earn points with each purchase and enjoy exclusive benefits. Join now to start earning rewards!"
+    }
+]
