@@ -343,14 +343,14 @@ const MenuOne = () => {
               >
                 <Link
                   className="nav-link text-title flex items-center gap-1"
-                  href="#!"
+                  href="/pages/faqs"
                 >
-                  <span>Pages</span>
-                  <span>
+                  <span>FAQs</span>
+                  {/* <span>
                     <Icon.CaretDown className="text-sm" />
-                  </span>
+                  </span> */}
                 </Link>
-                <ul className="sub-nav">
+                {/* <ul className="sub-nav">
                   <li
                     className={`sub-nav-item ${
                       pathname === "/pages/faqs" ? "active" : ""
@@ -396,7 +396,7 @@ const MenuOne = () => {
                       Partners
                     </Link>
                   </li>
-                </ul>
+                </ul> */}
               </li>
               <li
                 className={`nav-item h-full flex items-center justify-center ${
@@ -531,7 +531,7 @@ const MenuOne = () => {
               <div className="number text-button">+737 595 3483</div>
             </div>
             <div
-              className="menu-humburger hidden pointer"
+              className="menu-humburger text-[#9c8e62] hidden pointer"
               onClick={() => setOpenMenuMobile(!openMenuMobile)}
             >
               <Icon.List className="text-2xl" weight="bold" />
@@ -830,12 +830,12 @@ const MenuOne = () => {
                 >
                   <a
                     className="nav-link-mobile flex items-center justify-between"
-                    href="#!"
+                    href="/pages/faqs"
                   >
-                    <span className="body2 font-semibold">Pages </span>
-                    <Icon.CaretRight className="text-base" />
+                    <span className="body2 font-semibold">FAQs </span>
+                    {/* <Icon.CaretRight className="text-base" /> */}
                   </a>
-                  <ul
+                  {/* <ul
                     className={`sub-nav-mobile ${
                       openSubNavMobile === 5 ? "open" : ""
                     }`}
@@ -866,7 +866,7 @@ const MenuOne = () => {
                         Tier 1 Innovator Visa
                       </Link>
                     </li>
-                  </ul>
+                  </ul> */}
                 </li>
                 <li
                   className={`nav-item-mobile h-full flex-column gap-2 pt-4 pb-2 pl-3 pr-3 pointer blog ${
