@@ -15,18 +15,18 @@ export default function BlogListStyleTwo() {
           <TopNavOne />
           <MenuOne />
         </header>
-        <main className="content">
+        <main className="content inset-0 bg-gradient-to-r from-[#1c233d]/85 to-transparent">
           <BreadcrumbItem
             link="Blog"
             img="/images/banner/about1.jpg"
             title="Blog"
             desc="Discover valuable insights and expert advice on budgeting, investing, and retirement planning in our Financial Blogs section."
           />
+        </main>
           <Suspense>
             <LayoutListTwo />
           </Suspense>
           <CtaOne />
-        </main>
         <footer id="footer">
           <Footer />
         </footer>
