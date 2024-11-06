@@ -9,32 +9,22 @@ const CountryOne = () => {
       <div className="slider-main">
         <div className="slider-item">
           <div className="container">
-            <div className=" flex flex-col justify-between gap-y-10">
+            <div className="text-content flex flex-col justify-between gap-y-10">
               <div className="title">
                 <div className="heading2 animate__animated animate__fadeInLeft animate__delay-0-2s">
                   our Gateway to a New <br /> Life in Australia
                 </div>
                 <div className="body2text-dark mt-4 animate__animated animate__fadeInLeft animate__delay-0-8s">
                   Your trusted guide to making your move to Australia seamless
-                  and stress-free.
-                  <br />
-                  Whether you&apos;re looking to study, work, or permanently
-                  settle in Australia,
-                  <br />
-                  we provide expert advice and personalized assistance <br />
-                  to help you navigate the visa and immigration process with
-                  ease.
-                  <br />
-                  Our services include detailed information on various visa
-                  types, eligibility requirements,
-                  <br /> and step-by-step guidance on applications. From skilled
-                  migration, student visas,
-                  <br /> and family reunification to employer-sponsored visas,
-                  we ensure <br />
-                  you are well-informed and supported every step of the way.
-                  <br />
-                  Let us help you make Australia your new home with
-                  <br /> confidence and clarity.
+                  and stress-free.<br />
+                  Whether you&apos;re looking to study,work, or permanently
+                  settle in Australia,<br />
+                  we provide expert advice and personalized assistance 
+                  to help you navigate <br />the visa and immigration process with
+                  ease.Our services include detailed <br /> information on various visa
+                  types, eligibility requirements,<br />
+                   and step-by-step guidance on applications.Let us help you make<br />
+                    Australia your new home withconfidence and clarity.
                 </div>
               </div>
               {/* <div className="button-block animate__animated animate__fadeInLeft animate__delay-0-8s">

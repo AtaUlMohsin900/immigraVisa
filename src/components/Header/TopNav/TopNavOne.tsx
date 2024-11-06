@@ -26,12 +26,12 @@ const TopNavOne = () => {
             <div className="select-block relative">
               <select className="border-none outline-none bg-[#272c3f] text-white p-2 caption2">
                 <option value="English">English</option>
-                <option value="France">France</option>
+                {/* <option value="France">France</option>
                 <option value="Espana">Espana</option>
                 <option value="Russian">Russian</option>
                 <option value="Hindi">Hindi</option>
                 <option value="Arabi">Arabi</option>
-                <option value="Urdu">Urdu</option>
+                <option value="Urdu">Urdu</option> */}
               </select>
               <Icon.CaretDown
                 weight="bold"

@@ -18,22 +18,15 @@ const CountryThree = () => {
                 </div>
                 <div className="body2text-dark mt-4 animate__animated animate__fadeInLeft animate__delay-0-8s">
                   Welcome to our Germany Immigration Services webpage, where we
-                  offer comprehensive <br />
-                  support for your move to Germany. Whether you&apos;re aiming
+                  offer <br />comprehensive 
+                  support for your move to Germany. Whether you&apos;re <br />aiming
                   to work, study,
-                  <br /> or settle permanently, we provide expert advice and
+                   or settle permanently, we provide expert advice and<br />
                   step-by-step assistance
-                  <br /> throughout the visa and immigration process. Our
-                  services include <br />
-                  guidance on various visa options, such as work visas, student
-                  visas, family reunification,
-                  <br /> and permanent residency. With personalized
-                  consultations and up-to-date <br />
-                  information on requirements, we ensure a hassle-free
-                  experience <br />
-                  as you embark on your new life in Germany. Let us guide
-                  <br /> you through every stage of your immigration journey
-                  <br /> and help you make Germany your new home.
+                   throughout the visa and immigration process. <br /> Our
+                  services include
+                  guidance on various visa options, such as work visas, <br />
+                  we ensure a hassle-free experience as you embark on your new life in Germany.
                 </div>
               </div>
               {/* <div className="button-block animate__animated animate__fadeInLeft animate__delay-0-8s">
