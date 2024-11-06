@@ -9,7 +9,7 @@ const CountryOne = () => {
       <div className="slider-main">
         <div className="slider-item">
           <div className="container">
-            <div className="text-content flex flex-col justify-between gap-y-10">
+            <div className=" flex flex-col justify-between gap-y-10">
               <div className="title">
                 <div className="heading2 animate__animated animate__fadeInLeft animate__delay-0-2s">
                   our Gateway to a New <br /> Life in Australia
