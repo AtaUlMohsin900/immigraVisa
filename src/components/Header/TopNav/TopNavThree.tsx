@@ -34,7 +34,7 @@ const TopNavThree = () => {
                 <i className="icon-phone-call text-2xl"></i>
               </div>
               <div className="number text-button text-[#eaf3f7]">
-                +737 595 3483
+                +123 456 7890
               </div>
             </div>
           </div>

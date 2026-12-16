@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Developer documentation for the Universel Next.js website."
+    />
+    <title>Universel | Project Documentation</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <header class="mobile-header">
+      <a class="brand" href="#introduction">UNIVERSEL <span>Documentation</span></a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="sidebar"
+      >
+        <span class="sr-only">Toggle documentation menu</span>
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <aside class="sidebar" id="sidebar">
+      <a class="brand brand-sidebar" href="#introduction">
+        UNIVERSEL
+        <span>Project documentation</span>
+      </a>
+      <nav aria-label="Documentation sections">
+        <a href="#introduction">Introduction</a>
+        <a href="#requirements">Requirements</a>
+        <a href="#installation">Getting started</a>
+        <a href="#structure">Project structure</a>
+        <a href="#routes">Pages and routes</a>
+        <a href="#content">Content and components</a>
+        <a href="#styling">Styling and assets</a>
+        <a href="#commands">Development commands</a>
+        <a href="#deployment">Production deployment</a>
+      </nav>
+      <p class="sidebar-note">Standalone project guide</p>
+    </aside>
+
+    <main class="document">
+      <section class="doc-section hero" id="introduction">
+        <p class="eyebrow">PROJECT GUIDE</p>
+        <h1>Universel</h1>
+        <p class="lead">
+          A developer guide to installing, running, and customizing the
+          Universel website.
+        </p>
+        <div class="meta-grid">
+          <div><span>Framework</span><strong>Next.js 14</strong></div>
+          <div><span>Language</span><strong>TypeScript + React</strong></div>
+          <div><span>Styling</span><strong>SCSS + Tailwind CSS</strong></div>
+          <div><span>Package manager</span><strong>npm</strong></div>
+        </div>
+        <div class="notice">
+          This guide describes the source currently in this repository. Update
+          it when routes, scripts, or project conventions change.
+        </div>
+      </section>
+
+      <section class="doc-section" id="requirements">
+        <p class="eyebrow">BEFORE YOU BEGIN</p>
+        <h2>Requirements</h2>
+        <p>Install these tools before setting up the project:</p>
+        <ul>
+          <li><a href="https://nodejs.org/">Node.js</a> (an active LTS release)</li>
+          <li>npm, included with Node.js</li>
+          <li>Git, if you are cloning the repository</li>
+        </ul>
+      </section>
+
+      <section class="doc-section" id="installation">
+        <p class="eyebrow">GETTING STARTED</p>
+        <h2>Install and run locally</h2>
+        <ol class="steps">
+          <li>
+            <strong>Open the project directory</strong>
+            <pre><code>cd universel</code></pre>
+          </li>
+          <li>
+            <strong>Install dependencies</strong>
+            <pre><code>npm install</code></pre>
+          </li>
+          <li>
+            <strong>Start the development server</strong>
+            <pre><code>npm run dev</code></pre>
+          </li>
+          <li>
+            <strong>Open the local site</strong>
+            <p>
+              Visit <code>http://localhost:3000</code> in your browser. The
+              development server refreshes the page as you edit source files.
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="doc-section" id="structure">
+        <p class="eyebrow">REPOSITORY MAP</p>
+        <h2>Project structure</h2>
+        <pre class="tree"><code>src/
+  app/          Next.js App Router pages and layouts
+  components/   Reusable page sections and interface components
+  config/       Shared application configuration
+  data/         JSON content used by pages and components
+  styles/       Global SCSS styles
+  type/         Shared TypeScript types
+public/
+  images/       Images served from the site root
+documentation/
+  css/          Documentation styles
+  img/          Documentation image assets
+  js/           Documentation interactions
+  media/        Documentation media files
+  webfonts/     Documentation font files
+  index.html    This standalone guide</code></pre>
+        <p>
+          Next.js route files are named <code>page.tsx</code>. The root page is
+          <code>src/app/page.tsx</code>; the shared HTML layout and metadata
+          are defined in <code>src/app/layout.tsx</code>.
+        </p>
+      </section>
+
+      <section class="doc-section" id="routes">
+        <p class="eyebrow">APP ROUTES</p>
+        <h2>Pages and routes</h2>
+        <p>
+          These routes are defined under <code>src/app</code>. Dynamic
+          <code>[slug]</code> segments accept a value in the URL.
+        </p>
+        <div class="route-group">
+          <h3>Home</h3>
+          <ul>
+            <li><code>/</code></li>
+            <li><code>/homepages/home2</code> through <code>/homepages/home6</code></li>
+          </ul>
+        </div>
+        <div class="route-group">
+          <h3>About and services</h3>
+          <ul>
+            <li><code>/about/about-one</code>, <code>/about/about-two</code></li>
+            <li><code>/service/service-one</code>, <code>/service/service-two</code></li>
+            <li><code>/service/service-three</code>, <code>/service/service-more</code></li>
+          </ul>
+        </div>
+        <div class="route-group">
+          <h3>Case studies</h3>
+          <ul>
+            <li><code>/case-studies/case-studies-one</code> through <code>/case-studies/case-studies-six</code></li>
+            <li><code>/case-studies/detail</code> and <code>/case-studies/detail/[slug]</code></li>
+          </ul>
+        </div>
+        <div class="route-group">
+          <h3>Blog, contact, and other pages</h3>
+          <ul>
+            <li><code>/blog/blog-grid</code>, <code>/blog/blog-list-one</code>, <code>/blog/blog-list-two</code></li>
+            <li><code>/blog/blog-detail-one</code> and <code>/blog/blog-detail-one/[slug]</code></li>
+            <li><code>/blog/blog-detail-two</code></li>
+            <li><code>/contact/contact-one</code>, <code>/contact/contact-two</code></li>
+            <li><code>/pages/faqs</code>, <code>/pages/partners</code>, <code>/pages/pricing</code></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="doc-section" id="content">
+        <p class="eyebrow">CUSTOMIZATION</p>
+        <h2>Content and components</h2>
+        <p>
+          Pages compose reusable components from <code>src/components</code>.
+          For example, the home page imports the header, slider, service,
+          case-study, FAQ, blog, partner, and footer sections.
+        </p>
+        <ul>
+          <li>
+            Update structured page content in the relevant files under
+            <code>src/data</code>, where the component reads from JSON.
+          </li>
+          <li>
+            Change page composition by editing its
+            <code>src/app/.../page.tsx</code> file.
+          </li>
+          <li>
+            Edit shared interface sections in their corresponding
+            <code>src/components</code> files.
+          </li>
+          <li>
+            Keep image references consistent with files in
+            <code>public/images</code>; public assets are referenced from the
+            site root, for example <code>/images/example.jpg</code>.
+          </li>
+        </ul>
+      </section>
+
+      <section class="doc-section" id="styling">
+        <p class="eyebrow">DESIGN</p>
+        <h2>Styling and assets</h2>
+        <p>
+          Global styles are imported from <code>src/styles/style.scss</code>
+          by the root layout. The project also uses Tailwind CSS utility
+          classes. Follow existing component conventions when adjusting
+          spacing, colors, and responsive layouts.
+        </p>
+        <p>
+          Place website images in <code>public/images</code>. The
+          <code>documentation</code> folder is a separate static manual; its
+          <code>css</code>, <code>img</code>, <code>js</code>,
+          <code>media</code>, and <code>webfonts</code> folders are reserved
+          for documentation assets.
+        </p>
+      </section>
+
+      <section class="doc-section" id="commands">
+        <p class="eyebrow">NPM SCRIPTS</p>
+        <h2>Development commands</h2>
+        <div class="command-list">
+          <div><code>npm run dev</code><span>Start the local development server.</span></div>
+          <div><code>npm run lint</code><span>Run the configured Next.js lint checks.</span></div>
+          <div><code>npm run build</code><span>Create an optimized production build.</span></div>
+          <div><code>npm start</code><span>Serve a previously built production app.</span></div>
+        </div>
+        <p>
+          Run <code>npm run build</code> before <code>npm start</code>. Resolve
+          build errors before deploying.
+        </p>
+      </section>
+
+      <section class="doc-section" id="deployment">
+        <p class="eyebrow">RELEASE</p>
+        <h2>Production deployment</h2>
+        <ol>
+          <li>Install dependencies in the deployment environment.</li>
+          <li>Configure any required environment variables with your host.</li>
+          <li>Run <code>npm run build</code> and confirm it succeeds.</li>
+          <li>
+            Deploy using a host that supports Next.js, or run
+            <code>npm start</code> after building.
+          </li>
+        </ol>
+        <div class="notice">
+          Do not commit credentials or environment-specific secrets. Keep
+          private values in the hosting provider's secret configuration.
+        </div>
+      </section>
+
+      <footer class="doc-footer">
+        <span>Universel project documentation</span>
+        <a href="#introduction">Back to top ↑</a>
+      </footer>
+    </main>
+  </body>
+</html>

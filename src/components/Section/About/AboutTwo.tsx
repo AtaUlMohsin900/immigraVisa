@@ -23,7 +23,7 @@ const AboutTwo = () => {
           <div className="w-full lg:w-1/2">
             <div className="bg-img w-full overflow-hidden ">
               <Image
-                src="/images/component/assessment.png"
+                src="/images/component/assessment.jpg"
                 width={4000}
                 height={4000}
                 alt=""
@@ -32,7 +32,7 @@ const AboutTwo = () => {
             </div>
           </div>
           <div className="w-full lg:w-1/2 flex-col lg:pl-20">
-            <div className="heading3">Sohail Khan</div>
+            <div className="heading3">Willeum </div>
             <div className="nav-infor mt-8">
               <div className="list-nav flex items-center gap-10 border-b border-line w-fit">
                 {["about us", "mission", "vision"].map((item, index) => (
@@ -55,7 +55,7 @@ const AboutTwo = () => {
                 <div className="titletext-dark mt-4 text-black">
                   He has 8+ years of experience working in immigration law and
                   has gained experience working under various successful
-                  immigration lawyers and solicitors.Sohail Khan assists and
+                  immigration lawyers and solicitors.il Khan assists and
                   represents clients with a range of issues such as Student
                   Visas, Entrepreneur Visa, Work Permits, Sponsrship Licenses,
                   EU free Movement, Marriage Visas , asylum, Vist Visas.
@@ -184,7 +184,7 @@ const AboutTwo = () => {
                  </Link>
               <a
                 className="button-main text-on-surface text-[#55d061] hover:text-black border-2 border-bg-black  flex items-center gap-2"
-                href=" https://wa.me/07375953483"
+                href=" https://wa.me/#"
                 target="_blank"
                 rel="noopener noreferrer"
               >

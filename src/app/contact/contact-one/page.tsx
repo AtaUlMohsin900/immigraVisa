@@ -90,7 +90,7 @@ export default function ContactStyleOne() {
                         </div>
                         <div className="line-y"> </div>
                         <div className="text-button normal-case text-white">
-                          +737 595 3483
+                          +123 456 7890
                         </div>
                       </div>
                       <div className="item flex items-center gap-3 mt-5">

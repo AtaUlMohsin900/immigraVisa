@@ -93,7 +93,7 @@ const PaymentGatewayOneFirst = () => {
               <div className="relative">
                 <Link
                   className="button-main box-shadow text-[#55d061] hover:bg-[#55d061] hover:text-white text-on-surface bg-white flex items-center gap-2  relative z-[1]"
-                  href=" https://wa.me/07375953483"
+                  href=" #"
                   target="_blank"
                   rel="noopener noreferrer"
                 >

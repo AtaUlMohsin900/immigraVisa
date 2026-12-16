@@ -528,7 +528,7 @@ const MenuOne = () => {
             </div>
             <div className="text ml-3 text-white">
               <div className="text caption1 ">appointment</div>
-              <div className="number text-button">+737 595 3483</div>
+              <div className="number text-button">+123 456 7890</div>
             </div>
             <div
               className="menu-humburger text-[#9c8e62] hidden pointer"

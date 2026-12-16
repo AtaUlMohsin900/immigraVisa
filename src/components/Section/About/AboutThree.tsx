@@ -42,7 +42,7 @@ const AboutThree = () => {
                   width={5000}
                   height={5000}
                   className="w-full block"
-                  src="/images/component/assessment.png"
+                  src="/images/component/assessment.jpg"
                   alt=""
                 />
                 <div

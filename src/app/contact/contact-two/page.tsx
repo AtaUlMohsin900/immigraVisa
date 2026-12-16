@@ -99,7 +99,7 @@ export default function ContactStyleTwo() {
                     <Icon.Phone weight="fill" className="text-white text-2xl" />
                   </div>
                   <div className="line-y"></div>
-                  <div className="body2">+737 595 3483</div>
+                  <div className="body2">+123 456 7890</div>
                 </div>
                 <div className="item flex items-center gap-3 mt-5">
                   <div className="flex items-center justify-center w-8 h-8 bg-black flex-shrink-0">
