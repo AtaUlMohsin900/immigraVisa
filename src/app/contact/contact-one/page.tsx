@@ -114,7 +114,7 @@ export default function ContactStyleOne() {
                         </div>
                         <div className="line-y"> </div>
                         <div className="text-button normal-case text-white">
-                          12 Saint Pauls Road Coventry Westmidland CV65DF
+                          00 ABCD PRDD Road AFDCA CV65DF
                         </div>
                       </div>
                     </div>

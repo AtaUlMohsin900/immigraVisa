@@ -12,12 +12,12 @@ interface FormState {
 }
 
 
-export default function Footer(){ 
+export default function Footer() {
   const formRef = useRef<HTMLFormElement>(null);
   const [form, setForm] = useState<FormState>({
     name: "",
     email: ""
-   
+
   });
   const [loading, setLoading] = useState(false);
 
@@ -41,7 +41,7 @@ export default function Footer(){
           to_name: "Ariba",
           from_email: form.email,
           to_email: "aribafatima9000@gmail.com",
-         
+
         },
         "N_ws69kv5YjaEQLyS"
       )
@@ -52,7 +52,7 @@ export default function Footer(){
           setForm({
             name: "",
             email: ""
-            
+
           });
         },
         (error) => {
@@ -134,7 +134,7 @@ export default function Footer(){
                         className="caption1 has-line-before line-white text-surface hover-underline"
                         href="/about/about-two"
                       >
-                        About Universal
+                        About ImmigraVisa
                       </Link>
                     </li>
 
@@ -160,7 +160,7 @@ export default function Footer(){
                         className="caption1 has-line-before line-white text-surface hover-underline"
                         href="/contact/contact-two"
                       >
-                        Universal Testimonials
+                        ImmigraVisa Testimonials
                       </Link>
                     </li>
                     <li className="mt-1">
@@ -319,27 +319,27 @@ export default function Footer(){
                     <div className="caption2 text-surface">
                       Need help? 24/7{" "}
                     </div>
-                    <div className="fw-700 text-white mt-1">073-7595- 3483</div>
+                    <div className="fw-700 text-white mt-1">123-4567- 8914</div>
                   </div>
                 </div>
                 <div className="locate mt-3 flex items-center">
                   <Icon.MapPin weight="light" className="text-surface" />
                   <div className="caption1 text-surface ml-2">
-                    12 saint pauls road COVENTRY WESTMIDLAND CV65DF
+                    00 ABCD PRDD Road AFDCA CV65DF
                   </div>
                 </div>
-                <form 
-                ref={formRef}
-                onSubmit={handleSubmit}
-                className="send-block mt-5 flex items-center h-[46px]  overflow-hidden border-2 border-[#baaa84]">
+                <form
+                  ref={formRef}
+                  onSubmit={handleSubmit}
+                  className="send-block mt-5 flex items-center h-[46px]  overflow-hidden border-2 border-[#baaa84]">
                   <input
                     name="email"
                     value={form.email}
                     onChange={handleChange}
                     className="caption1text-dark h-full w-full pr-4 pl-3"
-                      type="email"
-                      placeholder="Email"
-                      required
+                    type="email"
+                    placeholder="Email"
+                    required
                   />
                   <button className="flex items-center justify-center w-[56px] h-[56px] bg-[#baaa84] flex-shrink-0">
                     <Icon.PaperPlaneTilt className="text-white   " />{loading ? "" : ""}
@@ -353,7 +353,7 @@ export default function Footer(){
           <div className="footer-bottom flex items-center justify-between pt-3 pb-3">
             <div className="left-block flex items-center">
               <div className="copy-right text-surface caption1">
-                ©2024 universal. All Rights Reserved.
+                ©2024 ImmigraVisa. All Rights Reserved.
               </div>
             </div>
             <div className="nav-link flex items-center gap-2.5">

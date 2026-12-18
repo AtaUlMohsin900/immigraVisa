@@ -13,7 +13,7 @@ const TopNavThree = () => {
               <i className="ph-light ph-map-pin text-white fs-20"></i>
               <Icon.MapPin className="text-white text-xl" />
               <span className="ml-2 caption1 text-white">
-                12 saint pauls road COVENTRY WESTMIDLAND CV65DF
+                00 ABCD PRDD Road AFDCA CV65DF
               </span>
             </div>
             <div className="mail lg:ml-7 flex items-center">

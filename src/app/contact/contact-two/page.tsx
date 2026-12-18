@@ -120,7 +120,7 @@ export default function ContactStyleTwo() {
                   </div>
                   <div className="line-y"></div>
                   <div className="body2">
-                    12 Saint Pauls Road Coventry Westmidland CV65DF
+                    00 ABCD PRDD Road AFDCA CV65DF
                   </div>
                 </div>
               </div>
@@ -196,9 +196,13 @@ export default function ContactStyleTwo() {
           </div>
         </div>
         <iframe
-          className="h-[500px] w-full"
-          src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d1039.7760155270746!2d-1.5014914964845496!3d52.425021164082146!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNTLCsDI1JzMwLjEiTiAxwrAzMCcwMi42Ilc!5e0!3m2!1sen!2s!4v1729965804345!5m2!1sen!2s"
-          loading="eager"
+          src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d13275.57186668783!2d73.05625599999999!3d33.7117184!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2s!4v1797603408940!5m2!1sen!2s"
+          width="1920"
+          height="800"
+          style={{ border: 0 }}
+          allowFullScreen
+          loading="lazy"
+          referrerPolicy="strict-origin-when-cross-origin"
         ></iframe>
         <CtaOne />
       </main>

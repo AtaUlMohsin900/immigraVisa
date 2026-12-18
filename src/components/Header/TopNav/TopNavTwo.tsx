@@ -28,7 +28,7 @@ const TopNavTwo = () => {
               <i className="ph-light ph-map-pin text-white fs-20"></i>
               <Icon.MapPin className="text-[#c0b596] text-xl" />
               <span className="ml-2 caption1 text-white">
-                12 Saint Pauls Road Coventry Westmidland CV65DF
+                00 ABCD PRDD Road AFDCA CV65DF
               </span>
             </div>
             <div className="line h-8 w-px bg-grey max-sm:hidden ml-4"></div>
@@ -38,7 +38,7 @@ const TopNavTwo = () => {
               <span className="ml-2 caption1 text-white">Info@uisl.uk</span>
             </div>
           </div>
-          
+
         </div>
         <div className="line w-[90%] h-px bg-grey mx-auto max-sm:hidden mt-1">
           {" "}

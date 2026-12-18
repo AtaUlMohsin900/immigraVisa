@@ -25,7 +25,7 @@ const TopNavFour = () => {
             <div className="location flex items-center max-lg:hidden">
               <Icon.MapPin className=" text-xl" />
               <span className="ml-2 caption1 ">
-                12 saint pauls road COVENTRY WESTMIDLAND CV65DF
+                00 ABCD PRDD Road AFDCA CV65DF
               </span>
             </div>
             <div className="list-social style-two flex items-center gap-2.5 max-sm:hidden">

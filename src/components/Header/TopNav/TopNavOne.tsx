@@ -12,7 +12,7 @@ const TopNavOne = () => {
             <div className="location flex items-center max-lg:hidden mr-2">
               <Icon.MapPin className="text-[#c0b596] text-xl" />
               <span className="ml-2 caption1 text-white">
-                12 Saint Pauls Road Coventry Westmidland CV65DF
+                00 ABCD PRDD Road AFDCA CV65DF
               </span>
             </div>
 

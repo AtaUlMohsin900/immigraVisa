@@ -24,7 +24,7 @@ const AboutSix = () => {
             <div className="heading3 text-white mt-3">
               The #1 Visa Consultant company in the Asian
             </div>
-            <div className="body1 text-placehover mt-10">{`At universal, we're passionate about helping freelancers succeed in today's competitive digital landscape. With years of experience in the industry, we understand the unique challenges & opportunities that freelancers face when it comes to SEO and digital marketing.`}</div>
+            <div className="body1 text-placehover mt-10">{`At ImmigraVisa, we're passionate about helping freelancers succeed in today's competitive digital landscape. With years of experience in the industry, we understand the unique challenges & opportunities that freelancers face when it comes to SEO and digital marketing.`}</div>
             <div className="flex items-center gap-4 mt-9">
               <div className="flex items-center">
                 <div className="img sm:w-12 w-10 sm:h-12 h-10  overflow-hidden bg-placehover p-0.5 z-[3]">

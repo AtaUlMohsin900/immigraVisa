@@ -33,7 +33,7 @@ const CardFive = () => {
             One of the Most Trusted Wealth Management Companies
           </div>
           <div className="body3text-dark mt-3 text-center">
-            universal - Empowering Your Imigration Trading Journey. Experience
+            ImmigraVisa - Empowering Your Imigration Trading Journey. Experience
             secure and transparent trading with our expert team and cutting-edge
             solutions.
           </div>

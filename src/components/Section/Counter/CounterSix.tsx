@@ -35,7 +35,7 @@ const CounterSix = () => {
         <div className="container flex items-center justify-center">
           <div className="lg:w-5/6 w-full">
             <div className="capitalize text-white text-center text-2xl font-medium lg:mt-10 mt-7">
-              universal is a leading Visa Consultant platform that provides
+              ImmigraVisa is a leading Visa Consultant platform that provides
               cutting-edge solutions for businesses and individuals seeking to
               leverage the power of Visa Consultant Practice.{" "}
             </div>
