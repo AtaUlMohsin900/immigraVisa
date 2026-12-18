@@ -37,9 +37,8 @@ const AboutTwo = () => {
               <div className="list-nav flex items-center gap-10 border-b border-line w-fit">
                 {["about us", "mission", "vision"].map((item, index) => (
                   <div
-                    className={`text-button-sm has-line-before line-2px line-blue cursor-pointer capitalize ${
-                      tabActive === item ? "active" : ""
-                    }`}
+                    className={`text-button-sm has-line-before line-2px line-blue cursor-pointer capitalize ${tabActive === item ? "active" : ""
+                      }`}
                     key={index}
                     onClick={() => handleTabActive(item)}
                   >
@@ -48,9 +47,8 @@ const AboutTwo = () => {
                 ))}
               </div>
               <div
-                className={`description item-filter ${
-                  tabActive === "about us" ? "show" : "hide"
-                }`}
+                className={`description item-filter ${tabActive === "about us" ? "show" : "hide"
+                  }`}
               >
                 <div className="titletext-dark mt-4 text-black">
                   He has 8+ years of experience working in immigration law and
@@ -93,9 +91,8 @@ const AboutTwo = () => {
                 </div>
               </div>
               <div
-                className={`description item-filter ${
-                  tabActive === "mission" ? "show" : "hide"
-                }`}
+                className={`description item-filter ${tabActive === "mission" ? "show" : "hide"
+                  }`}
               >
                 <div className="title body3text-dark mt-4">
                   To empower individuals and families by providing
@@ -133,13 +130,12 @@ const AboutTwo = () => {
                 </div>
               </div>
               <div
-                className={`description item-filter ${
-                  tabActive === "vision" ? "show" : "hide"
-                }`}
+                className={`description item-filter ${tabActive === "vision" ? "show" : "hide"
+                  }`}
               >
                 <div className="title body3text-dark mt-4">
-                Vision:
-                To be a trusted global leader in immigration consultancy, transforming lives and building diverse communities across borders.
+                  Vision:
+                  To be a trusted global leader in immigration consultancy, transforming lives and building diverse communities across borders.
                 </div>
                 <div className="more-infor mt-6">
                   <div className="infor flex items-center gap-3">
@@ -173,15 +169,15 @@ const AboutTwo = () => {
               </div>
             </div>
             <div className="button-block flex items-center gap-5 md:mt-10 mt-6 pb-2">
-              
-                 <Link 
-                 href="#" 
-                 download={"/universel.pdf"} // Path to your PDF file
-                 target="_blank" // Opens in a new tab
-                 rel="noopener noreferrer" // Security best practice 
-                 className="button-main text-on-surface text-[#131935] hover:text-[#99895c] border-2 border-bg-black  flex items-center gap-2">
-                   <FaDownload />About us
-                 </Link>
+
+              <Link
+                href="#"
+                download={"/ImmigraVisa.pdf"} // Path to your PDF file
+                target="_blank" // Opens in a new tab
+                rel="noopener noreferrer" // Security best practice 
+                className="button-main text-on-surface text-[#131935] hover:text-[#99895c] border-2 border-bg-black  flex items-center gap-2">
+                <FaDownload />About us
+              </Link>
               <a
                 className="button-main text-on-surface text-[#55d061] hover:text-black border-2 border-bg-black  flex items-center gap-2"
                 href=" https://wa.me/#"

@@ -4,7 +4,6 @@
         "title": "What services does the consultant offer for student visas?",
         "desc": "Our Consultant provides complete assistance for student visas, including application guidance, document preparation, mock interview sessions, and continuous support throughout the entire process"
     },
-    
     {
         "id": 2,
         "title": "How does our consultant help with university and course selection?",
@@ -12,12 +11,12 @@
     },
     {
         "id": 3,
-        "title": "What type of admission support does Universel Consultant provide?",
+        "title": "What type of admission support does ImmigraVisa Consultant provide?",
         "desc": "We offer application reviews, advice on crafting compelling Statements of Purpose (SOPs), assistance with recommendation letters, and interview coaching to enhance your university application."
     },
     {
         "id": 4,
-        "title": "How does Universel Consultant support students before departure?",
+        "title": "How does ImmigraVisa Consultant support students before departure?",
         "desc": "We provide pre-departure orientations, help with travel arrangements such as flight bookings and airport pickups, and offer comprehensive packing lists to ensure you're fully prepared for living and studying abroad."
     },
     {
