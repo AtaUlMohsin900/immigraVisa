@@ -353,7 +353,7 @@ export default function Footer() {
           <div className="footer-bottom flex items-center justify-between pt-3 pb-3">
             <div className="left-block flex items-center">
               <div className="copy-right text-surface caption1">
-                ©2024 ImmigraVisa. All Rights Reserved.
+                ©2026ImmigraVisa. All Rights Reserved.
               </div>
             </div>
             <div className="nav-link flex items-center gap-2.5">

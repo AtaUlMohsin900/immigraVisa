@@ -54,7 +54,7 @@ const LayoutDetailTwo: React.FC<Props> = ({
                     goals.”.
                   </div>
                   <span className="text-xs uppercase font-bold mt-4">
-                    Tony Nguyen, CEO of Avitex
+                    Tony Nguyen, CEO of John
                   </span>
                 </div>
               </div>
@@ -303,7 +303,7 @@ const LayoutDetailTwo: React.FC<Props> = ({
                     <input
                       className="bg-white  p-4 w-full"
                       type="email"
-                      placeholder="avitex@mail.com"
+                      placeholder="John@mail.com"
                       required
                     />
                   </div>

@@ -114,7 +114,7 @@ export default function CaseStudyDetail({
                       alt=""
                     />
                     <span className="text-button text-white">
-                      {foundPost?.author || "Avitex"}{" "}
+                      {foundPost?.author || "John"}{" "}
                     </span>
                   </div>
                   <div className="space text-3xl font-normal text-white">-</div>

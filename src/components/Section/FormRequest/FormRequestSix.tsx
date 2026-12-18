@@ -26,7 +26,7 @@ const FormRequestSix: React.FC<Props> = ({ bgImg, classname }) => {
               future together
             </div>
             <div className="caption1 text-surface mt-4">
-              Job Searching Just Got Easy. Use Jobtex to run a hiring site and
+              Job Searching Just Got Easy. Use Branee to run a hiring site and
               earn
               <br />
               money in the process!

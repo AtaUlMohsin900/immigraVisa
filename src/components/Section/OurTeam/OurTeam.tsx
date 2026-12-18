@@ -106,7 +106,7 @@ const OurTeam = () => {
             <div className="infor text-center pt-4">
               <div className="name heading6">John Doe</div>
               <div className="caption1text-dark">
-              Lead Consultant{" "}
+                Lead Consultant{" "}
               </div>
             </div>
           </div>
@@ -173,7 +173,7 @@ const OurTeam = () => {
             </div>
             <div className="infor text-center pt-4">
               <div className="name heading6">Christina</div>
-              <div className="caption1text-dark">CEO Practice Avitex</div>
+              <div className="caption1text-dark">CEO Practice John</div>
             </div>
           </div>
         </div>

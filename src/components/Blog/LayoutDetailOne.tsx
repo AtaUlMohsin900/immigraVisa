@@ -57,9 +57,8 @@ const LayoutDetailOne: React.FC<Props> = ({
                 ].map((item) => (
                   <div
                     key={item}
-                    className={`nav-item  flex items-center justify-between p-3 cursor-pointer text-buttontext-dark capitalize ${
-                      item === category ? "active" : ""
-                    }`}
+                    className={`nav-item  flex items-center justify-between p-3 cursor-pointer text-buttontext-dark capitalize ${item === category ? "active" : ""
+                      }`}
                     onClick={() => handleCategory(item)}
                   >
                     {item}
@@ -114,9 +113,8 @@ const LayoutDetailOne: React.FC<Props> = ({
                 ].map((item) => (
                   <div
                     key={item}
-                    className={`caption2 py-2 px-4 bg-surface hover:bg-black hover:text-white duration-300 cursor-pointer ${
-                      item === tag ? "active" : ""
-                    }`}
+                    className={`caption2 py-2 px-4 bg-surface hover:bg-black hover:text-white duration-300 cursor-pointer ${item === tag ? "active" : ""
+                      }`}
                     onClick={() => handleTag(item)}
                   >
                     {item}
@@ -139,7 +137,7 @@ const LayoutDetailOne: React.FC<Props> = ({
                   <div className="author caption2text-dark">
                     by{" "}
                     <span className="text-black">
-                      {data?.author || "Avitex"}{" "}
+                      {data?.author || "John"}{" "}
                     </span>
                   </div>
                   <div className="item-date flex items-center">
@@ -171,7 +169,7 @@ const LayoutDetailOne: React.FC<Props> = ({
                     goals.”.
                   </div>
                   <span className="text-xs uppercase font-bold mt-4">
-                    Tony Nguyen, CEO of Avitex
+                    Tony Nguyen, CEO of John
                   </span>
                 </div>
               </div>
@@ -420,7 +418,7 @@ const LayoutDetailOne: React.FC<Props> = ({
                     <input
                       className="bg-white  p-4 w-full"
                       type="email"
-                      placeholder="avitex@mail.com"
+                      placeholder="John@mail.com"
                       required
                     />
                   </div>
