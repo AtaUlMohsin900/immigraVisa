@@ -13,7 +13,7 @@ const TopNavThree = () => {
               <i className="ph-light ph-map-pin text-white fs-20"></i>
               <Icon.MapPin className="text-white text-xl" />
               <span className="ml-2 caption1 text-white">
-                00 ABCD PRDD Road AFDCA CV65DF
+                123 Business Avenue, Suite 100, New York, NY 10001
               </span>
             </div>
             <div className="mail lg:ml-7 flex items-center">
@@ -26,7 +26,7 @@ const TopNavThree = () => {
           <div className="right-block flex items-center gap-3">
             <div className="mail flex items-center">
               <Icon.Envelope className="text-white text-xl" />
-              <span className="ml-2 caption1 text-white">Info@uisl.uk</span>
+              <span className="ml-2 caption1 text-white">info@example.com</span>
             </div>
             <div className="w-px h-6 bg-[#272c3f] max-sm:hidden"></div>
             <div className="phone-number flex items-center bg-white py-0.5 px-2  gap-2 max-sm:hidden">

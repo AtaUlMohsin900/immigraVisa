@@ -45,7 +45,7 @@ const FormRequestTwo: React.FC<Props> = ({ bgImg, classname }) => {
           from_name: form.name,
           to_name: "Ariba",
           from_email: form.email,
-          to_email: "aribafatima9000@gmail.com",
+          to_email: "your-email@example.com",
           message: form.message,
         },
         "N_ws69kv5YjaEQLyS"

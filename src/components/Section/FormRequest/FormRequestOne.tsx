@@ -40,7 +40,7 @@ const FormRequestOne = () => {
           from_name: form.name,
           to_name: "Ariba",
           from_email: form.email,
-          to_email: "aribafatima9000@gmail.com",
+          to_email: "your-email@example.com",
         
         },
         "N_ws69kv5YjaEQLyS"

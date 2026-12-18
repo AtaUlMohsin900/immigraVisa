@@ -28,14 +28,14 @@ const TopNavTwo = () => {
               <i className="ph-light ph-map-pin text-white fs-20"></i>
               <Icon.MapPin className="text-[#c0b596] text-xl" />
               <span className="ml-2 caption1 text-white">
-                00 ABCD PRDD Road AFDCA CV65DF
+                123 Business Avenue, Suite 100, New York, NY 10001
               </span>
             </div>
             <div className="line h-8 w-px bg-grey max-sm:hidden ml-4"></div>
 
             <div className="mail lg:ml-5 flex items-center">
               <Icon.Envelope className="text-[#c0b596] text-xl" />
-              <span className="ml-2 caption1 text-white">Info@uisl.uk</span>
+              <span className="ml-2 caption1 text-white">info@example.com</span>
             </div>
           </div>
 

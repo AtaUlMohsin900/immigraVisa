@@ -44,7 +44,7 @@ export default function ContactStyleTwo() {
           from_name: form.name,
           to_name: "Ariba",
           from_email: form.email,
-          to_email: "aribafatima9000@gmail.com",
+          to_email: "your-email@example.com",
           message: form.message,
         },
         "N_ws69kv5YjaEQLyS"
@@ -109,7 +109,7 @@ export default function ContactStyleTwo() {
                     />
                   </div>
                   <div className="line-y"></div>
-                  <div className="body2">Info@uisl.uk</div>
+                  <div className="body2">info@example.com</div>
                 </div>
                 <div className="item flex items-center gap-3 mt-5">
                   <div className="flex items-center justify-center w-8 h-8 bg-black flex-shrink-0">
@@ -120,7 +120,7 @@ export default function ContactStyleTwo() {
                   </div>
                   <div className="line-y"></div>
                   <div className="body2">
-                    00 ABCD PRDD Road AFDCA CV65DF
+                    123 Business Avenue, Suite 100, New York, NY 10001
                   </div>
                 </div>
               </div>

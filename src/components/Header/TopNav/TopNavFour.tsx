@@ -25,7 +25,7 @@ const TopNavFour = () => {
             <div className="location flex items-center max-lg:hidden">
               <Icon.MapPin className=" text-xl" />
               <span className="ml-2 caption1 ">
-                00 ABCD PRDD Road AFDCA CV65DF
+                123 Business Avenue, Suite 100, New York, NY 10001
               </span>
             </div>
             <div className="list-social style-two flex items-center gap-2.5 max-sm:hidden">

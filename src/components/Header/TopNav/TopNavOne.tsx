@@ -12,14 +12,14 @@ const TopNavOne = () => {
             <div className="location flex items-center max-lg:hidden mr-2">
               <Icon.MapPin className="text-[#c0b596] text-xl" />
               <span className="ml-2 caption1 text-white">
-                00 ABCD PRDD Road AFDCA CV65DF
+                123 Business Avenue, Suite 100, New York, NY 10001
               </span>
             </div>
 
             <div className="line h-8 w-px bg-grey max-sm:hidden ml-2"></div>
             <div className="mail lg:ml-4 flex items-center">
               <Icon.Envelope className="text-[#c0b596]  text-xl" />
-              <span className="ml-2 caption1 text-white">Info@uisl.uk</span>
+              <span className="ml-2 caption1 text-white">info@example.com</span>
             </div>
           </div>
           <div className="right-block flex items-center gap-5">

@@ -102,7 +102,7 @@ export default function ContactStyleOne() {
                         </div>
                         <div className="line-y"> </div>
                         <div className="text-button normal-case text-white">
-                          Info@uisl.uk
+                          info@example.com
                         </div>
                       </div>
                       <div className="item flex items-center gap-3 mt-5">
@@ -114,7 +114,7 @@ export default function ContactStyleOne() {
                         </div>
                         <div className="line-y"> </div>
                         <div className="text-button normal-case text-white">
-                          00 ABCD PRDD Road AFDCA CV65DF
+                          123 Business Avenue, Suite 100, New York, NY 10001
                         </div>
                       </div>
                     </div>

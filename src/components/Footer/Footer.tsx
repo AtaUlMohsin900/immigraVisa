@@ -40,7 +40,7 @@ export default function Footer() {
           from_name: form.name,
           to_name: "Ariba",
           from_email: form.email,
-          to_email: "aribafatima9000@gmail.com",
+          to_email: "your-email@example.com",
 
         },
         "N_ws69kv5YjaEQLyS"
@@ -325,7 +325,7 @@ export default function Footer() {
                 <div className="locate mt-3 flex items-center">
                   <Icon.MapPin weight="light" className="text-surface" />
                   <div className="caption1 text-surface ml-2">
-                    00 ABCD PRDD Road AFDCA CV65DF
+                    123 Business Avenue, Suite 100, New York, NY 10001
                   </div>
                 </div>
                 <form
@@ -353,7 +353,7 @@ export default function Footer() {
           <div className="footer-bottom flex items-center justify-between pt-3 pb-3">
             <div className="left-block flex items-center">
               <div className="copy-right text-surface caption1">
-                ©2026ImmigraVisa. All Rights Reserved.
+                © 2026 ImmigraVisa. All Rights Reserved.
               </div>
             </div>
             <div className="nav-link flex items-center gap-2.5">

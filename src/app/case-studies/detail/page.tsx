@@ -87,7 +87,7 @@ export default function CaseStudyDetail() {
                     <div className="line-x mt-4"></div>
                     <div className="infor-item flex items-center justify-between mt-4">
                       <div className="text-button">Completed Date</div>
-                      <div className="body3text-dark">09/07/2024</div>
+                      <div className="body3text-dark">09/07/2026</div>
                     </div>
                     <div className="line-x mt-4"></div>
                     <div className="infor-item flex items-center justify-between mt-4">
