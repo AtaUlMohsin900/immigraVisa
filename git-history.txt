@@ -1,0 +1,11 @@
+9dd2ce0e144f027c7b112271b8bf1065253b8045 | ataulmohsin | 103097405+AtaUlMohsin900@users.noreply.github.com | 2026-12-18 16:06:33 +0000 | update
+fde6e0a29a859ab62aee87167898e325705c8ed8 | AtaUlMohsin900 | ataulmohsin@gmail.com | 2026-12-18 20:45:25 +0500 | Add case study detail pages and contact sections
+9ae6b4d87d8dfc1d076b8107909e16e98febf417 | AtaUlMohsin900 | ataulmohsin@gmail.com | 2026-12-18 20:18:58 +0500 | Add blog detail pages, layout components, and data files
+5534173be1c8d7a2d9a403dabc220828ff69dd5b | AtaUlMohsin900 | ataulmohsin@gmail.com | 2026-12-18 19:36:51 +0500 | Add project documentation, AboutTwo component, and FAQs data
+50fe0685b42e4689b7e4ce3ed0d2ce91fc205b42 | AtaUlMohsin900 | ataulmohsin@gmail.com | 2026-12-18 19:22:30 +0500 | Add contact pages, navigation components, and assets for ImmigraVisa rebranding
+d9a78ed6a1896de7e1aa060ed521b6c25f304579 | AtaUlMohsin900 | ataulmohsin@gmail.com | 2026-12-17 01:18:36 +0500 | Refactor code structure for improved readability and maintainability
+176dbe4b91c6164818e4de5932e2f744a07e0733 | ataulmohsin900@gmail.com | ataulmohsin900@gmail.com | 2024-11-06 17:22:41 +0500 | response_issues
+065ae2dec00303eb674881c5fb87ba2df7b6b7b0 | ataulmohsin900@gmail.com | ataulmohsin900@gmail.com | 2024-11-06 13:06:22 +0500 | mobile_bg_color
+b50d7a1ce92f282ba706c2829b3f6b9c2a753f8b | ataulmohsin900@gmail.com | ataulmohsin900@gmail.com | 2024-11-06 00:36:00 +0500 | new_update
+ae97863664460b99c78d55b4cdaec005df2c962d | ataulmohsin900@gmail.com | ataulmohsin900@gmail.com | 2024-10-30 22:05:26 +0500 | initial_commit
+2b63c4cc73a1d73f60fe73e706326f092c38d6a1 | ataulmohsin900@gmail.com | ataulmohsin900@gmail.com | 2024-10-30 01:34:01 +0500 | initial commit
